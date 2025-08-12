@@ -1,0 +1,31 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+
+# Maven
+/target/
+/.mvn/
+
+# Gradle
+/build/
+/.gradle/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+*.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env secrets
+.env
+
